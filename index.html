@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Muntaha’s Portfolio </title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Header section -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- logo-->
+      <a class="logo" href="#home">
+        <span class="logo-dot"></span>
+        <span class="logo-text">Muntaha<span class="accent">.dev</span></span>
+      </a>
+      <!-- nav-->
+      <nav id="primary-nav" class="nav">
+        <a href="#about"><i class="fa-solid fa-user icon"></i><span>About</span></a>
+        <a href="#projects"><i class="fa-solid fa-code icon"></i><span>Projects</span></a>
+        <a href="#contact"><i class="fa-solid fa-envelope icon"></i><span>Contact</span></a>
+        <a class="btn btn-ghost" target="_blank" href="https://github.com/MuntahaQA">
+          <i class="fa-brands fa-github icon"></i><span>GitHub</span>
+        </a>
+        <a class="btn btn-ghost" target="_blank" href="https://www.linkedin.com/in/muntaha-alqahtani-12a518175">
+          <i class="fa-brands fa-linkedin icon"></i><span>LinkedIn</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section id="home" class="hero">
+    <!-- vedio -->
+    <video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="assets/hero.mp4">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+    <!-- hero content -->
+    <div class="container hero-grid">
+      <div class="hero-box">
+        <p class="hero-title">Full-Stack & Front-End Developer</p>
+        <h1>Muntaha’s <span class="accent">Portfolio</span></h1>
+        <p class="intro">
+          I turn ideas into clean, accessible interfaces—HTML, CSS architecture, and JavaScript—focused on Core Web
+          Vitals. I also work with Python, SQL, and modern tooling.
+        </p>
+        <div class="button">
+          <a href="#projects" class="btn btn-lilac">
+            <i class="fa-solid fa-eye icon" ></i> View Projects
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services section  -->
+  <section id="services" class="section section-dark">
+    <div class="container">
+      <div class="section-head">
+        <h2>Capabilities</h2>
+      </div>
+
+  <!-- services card -->
+      <div class="cards">
+        <article class="card">
+          <i class="fa-solid fa-swatchbook card-icon"></i>
+          <h3>UI Design</h3>
+          <p>Create clean, modern interfaces that are accessible and responsive.</p>
+        </article>
+
+        <article class="card">
+          <i class="fa-solid fa-code card-icon" ></i>
+          <h3>Front-End Dev</h3>
+          <p>Semantic HTML, modern CSS, and vanilla JS for fast, reliable sites.</p>
+        </article>
+
+        <article class="card">
+          <i class="fa-solid fa-gauge-high card-icon"></i>
+          <h3>Performance</h3>
+          <p>Ship lightweight pages with Core Web Vitals in mind.</p>
+        </article>
+
+        <article class="card">
+          <i class="fa-solid fa-mobile-screen-button card-icon" ></i>
+          <h3>Responsive</h3>
+          <p>Fluid layouts that look great on every device.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Projects</h2>
+      </div>
+  <!-- Projects card  -->
+
+      <div class="projects">
+        <article class="project">
+          <img loading="lazy"
+            src="assets/shopping website.jpg"
+            alt="clothing website">
+          <div class="project-body">
+            <h3>clothing Website</h3>
+            <p>Responsive clothing Website site with product catalog and cart, built with HTML, CSS, and JavaScript.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img loading="lazy"
+            src="assets/travel app.jpg"
+            alt="Travel planning app ">
+          <div class="project-body">
+            <h3>AFFAQ — Traveling App</h3>
+            <p>Travel planning application to simplify booking and itineraries, with a friendly UI.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img loading="lazy"
+            src="assets/Ai.jpg"
+            alt="AI model">
+          <div class="project-body">
+            <h3>AI Classification Model</h3>
+            <p>ML model with Python (Pandas, scikit-learn, NLTK); feature engineering and evaluation pipeline.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section  -->
+  <section id="about" class="section section-dark">
+    <div class="container about-grid">
+      <div>
+        <h2>About Me</h2>
+        <p>I’m a developer who loves tidy CSS and accessible UI. I build inclusive, performant interfaces with semantic
+          HTML, modern CSS, and JavaScript—supported by Python and database skills.</p>
+
+        <ul class="skills_list">
+          <li>Accessibility-first UI (semantic HTML, WCAG-aligned).</li>
+          <li>Modern CSS (Grid/Flexbox), responsive layouts, tidy architecture.</li>
+          <li>JavaScript fundamentals; component-based thinking.</li>
+          <li>Performance minded: Core Web Vitals, lazy loading.</li>
+          <li>Git/GitHub, npm, ESLint/Prettier; Figma → code.</li>
+        </ul>
+      </div>
+
+      <!--Quick Info section -->
+      <aside class="panel">
+        <h3 id="qi">Quick Info</h3>
+        <dl>
+          <dt><i class="fa-solid fa-location-dot" ></i> Location </dt>
+          <dd> Riyadh, Saudi Arabia </dd>
+
+          <dt><i class="fa-solid fa-code" ></i> Stack </dt>
+          <dd> HTML • CSS • JavaScript • Python • Dart • Java </dd>
+
+          <dt><i class="fa-solid fa-bolt"></i> Focus </dt>
+          <dd> Accessible UI, performance, responsive design</dd>
+
+          <dt><i class="fa-solid fa-language"></i> Languages </dt>
+          <dd> Arabic,English </dd>
+
+          <dt><i class="fa-regular fa-calendar-check"></i> Availability </dt>
+          <dd> Open to junior roles</dd>
+
+          <dt><i class="fa-regular fa-file-lines" ></i> Résumé</dt>
+          <dd><a href="assets/Muntaha resume.pdf" download>Download PDF</a></dd>
+
+          <dt><i class="fa-solid fa-envelope"></i> Email</dt>
+          <dd><a href="mailto:muntahaalqahtani856@gmail.com">muntahaalqahtani856@gmail.com</a></dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Footer section -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p class="small"> © <span id="y"></span> Muntaha Alqahtani — Built with ❤️ </p>
+    </div>
+  </footer>
+
+
+</body>
+
+</html>
